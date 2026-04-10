@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/taskflow-dashboard/static/css/main.db4f7878.css",
+    "main.js": "/taskflow-dashboard/static/js/main.1d55e375.js",
+    "static/js/453.9d5f9a30.chunk.js": "/taskflow-dashboard/static/js/453.9d5f9a30.chunk.js",
+    "index.html": "/taskflow-dashboard/index.html",
+    "main.db4f7878.css.map": "/taskflow-dashboard/static/css/main.db4f7878.css.map",
+    "main.1d55e375.js.map": "/taskflow-dashboard/static/js/main.1d55e375.js.map",
+    "453.9d5f9a30.chunk.js.map": "/taskflow-dashboard/static/js/453.9d5f9a30.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.db4f7878.css",
+    "static/js/main.1d55e375.js"
+  ]
+}
